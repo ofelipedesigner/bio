@@ -131,11 +131,13 @@
       .proj-head a:hover,.proj-head a:active,.proj-head a:focus-visible{color:var(--accent)}
       .rail{
         display:flex;gap:16px;overflow-x:auto;padding-bottom:8px;
-        scroll-snap-type:x mandatory;scrollbar-width:none;
-        margin:0 -20px;padding-left:20px;padding-right:20px;
+        scroll-snap-type:x mandatory;scroll-padding-inline:20px;scrollbar-width:none;
+        margin:0 -20px;
       }
       .rail::-webkit-scrollbar{display:none}
       .proj{flex:0 0 84%;scroll-snap-align:start}
+      .proj:first-child{margin-left:20px}
+      .proj:last-child{margin-right:20px}
       .proj .thumb{display:block;position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--border);aspect-ratio:808/632;background:var(--surface-2)}
       .proj .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
       .proj:hover .thumb img{transform:scale(1.04)}
